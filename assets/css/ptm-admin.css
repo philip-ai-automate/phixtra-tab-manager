@@ -1,0 +1,140 @@
+/* Phixtra Tab Manager — Admin Styles */
+
+.ptm-wrap h1 { margin-bottom: 5px; }
+.ptm-subtitle { color: #646970; margin-bottom: 20px; }
+
+/* ── Layout editor ─────────────────────────────────────── */
+.ptm-layout-editor {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    margin-top: 20px;
+}
+
+.ptm-panel {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    padding: 16px 20px 20px;
+}
+
+.ptm-active-panel  { flex: 1 1 60%; }
+.ptm-available-panel { flex: 1 1 38%; }
+
+.ptm-panel h2 {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 0 4px;
+    padding: 0;
+    border: none;
+}
+
+/* ── Tab list ──────────────────────────────────────────── */
+.ptm-tabs-list {
+    margin: 10px 0;
+    padding: 0;
+    list-style: none;
+    min-height: 40px;
+}
+
+.ptm-tab-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 10px;
+    margin-bottom: 4px;
+    background: #f6f7f7;
+    border: 1px solid #dcdcde;
+    border-radius: 3px;
+    cursor: default;
+}
+
+.ptm-tab-row:hover { background: #f0f0f1; }
+
+.ptm-drag-handle {
+    cursor: grab;
+    color: #a7aaad;
+    flex-shrink: 0;
+}
+.ptm-drag-handle:active { cursor: grabbing; }
+
+.ptm-tab-title { flex: 1; font-size: 13px; }
+
+/* ── Badges ────────────────────────────────────────────── */
+.ptm-tab-badge {
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 2px 7px;
+    border-radius: 10px;
+    letter-spacing: 0.4px;
+    flex-shrink: 0;
+}
+
+.ptm-badge-core        { background: #e0f0ff; color: #0a4b78; }
+.ptm-badge-global      { background: #e6f4ea; color: #1a6130; }
+.ptm-badge-product     { background: #fef3c7; color: #92400e; }
+.ptm-badge-third_party { background: #f3e8ff; color: #6b21a8; }
+
+/* ── Actions ───────────────────────────────────────────── */
+.ptm-tab-actions { display: flex; gap: 4px; align-items: center; flex-shrink: 0; }
+
+.button-link-delete {
+    color: #b32d2e !important;
+    border-color: #b32d2e !important;
+}
+.button-link-delete:hover {
+    background: #b32d2e !important;
+    color: #fff !important;
+}
+
+/* ── Sortable placeholder ──────────────────────────────── */
+.ptm-placeholder {
+    height: 38px;
+    margin-bottom: 4px;
+    background: #dff0d8;
+    border: 2px dashed #3c763d;
+    border-radius: 3px;
+}
+
+/* ── Save row ──────────────────────────────────────────── */
+.ptm-save-row { margin-top: 12px; }
+
+/* ── Available list ────────────────────────────────────── */
+.ptm-available-list {
+    margin: 10px 0;
+    padding: 0;
+    list-style: none;
+}
+
+.ptm-available-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 10px;
+    margin-bottom: 4px;
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 3px;
+}
+
+.ptm-available-row .ptm-tab-title { flex: 1; font-size: 13px; }
+.ptm-empty { color: #646970; font-style: italic; font-size: 13px; }
+
+/* ── Product metabox ───────────────────────────────────── */
+.ptm-product-tabs { padding: 10px 0; }
+
+.ptm-add-tab-section {
+    margin-top: 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+/* Responsive stacking for narrow editor */
+@media (max-width: 900px) {
+    .ptm-layout-editor { flex-direction: column; }
+    .ptm-active-panel,
+    .ptm-available-panel { flex: 1 1 100%; }
+}
