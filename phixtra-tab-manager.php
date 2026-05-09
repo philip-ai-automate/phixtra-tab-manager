@@ -12,6 +12,14 @@
 
 defined( 'ABSPATH' ) || exit;
 
+// Declare compatibility with WooCommerce features this plugin doesn't affect.
+add_action( 'before_woocommerce_init', function () {
+    if ( class_exists( '\Automattic\WooCommerce\Utilities\FeaturesUtil' ) ) {
+        \Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility( 'custom_order_tables', __FILE__, true );
+        \Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility( 'cart_checkout_blocks', __FILE__, true );
+    }
+} );
+
 define( 'PTM_VERSION', '1.0.0' );
 define( 'PTM_FILE',    __FILE__ );
 define( 'PTM_DIR',     plugin_dir_path( __FILE__ ) );
